@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+    <style>
+  html {
+    scroll-behavior: smooth;
+  }
+</style>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikhil Paints - Color Your Dreams</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#0ea5e9', // sky-500
+              secondary: '#f97316', // orange-500
+              asian: '#f59e0b', // amber-500
+              astral: '#10b981' // emerald-500
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-r from-primary to-secondary h-screen flex items-center justify-center">
+        <div class="absolute inset-0 bg-black opacity-30"></div>
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <div class="flex justify-center mb-8">
+                <div class="w-40 h-40 bg-white rounded-full flex items-center justify-center">
+                    <!-- Logo Placeholder -->
+                     <img src="onlylogo.png" alt="logo" width="125">
+                </div>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6">Color Your Dreams</h1>
+            <p class="text-xl md:text-2xl text-white mb-8 max-w-2xl mx-auto">Premium paint solutions for your home and business. Authorized dealer of Asian Paints & Astral Paints.</p>
+            <a href="tel:+919876543210" class="inline-block md:hidden px-8 py-4 bg-white text-primary font-bold rounded-full hover:bg-gray-100 transition duration-300">
+                Call Now
+            </a>
+            <a href="https://share.google/KPjqUEFr6M6XrpFX4" target="_blank" class="hidden md:inline-block px-8 py-4 bg-white text-primary font-bold rounded-full hover:bg-gray-100 transition duration-300">
+                Visit Our Store
+            </a>
+        </div>
+    </section>
+
+    <!-- Dealership Section -->
+    <section class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 text-gray-800">Our Authorized Dealerships</h2>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-12">
+                <div class="bg-white rounded-xl shadow-xl overflow-hidden w-full max-w-md">
+                    <div class="h-48 bg-asian flex items-center justify-center">
+                        <div class="text-4xl font-bold text-white">Astral Paints</div>
+                    </div>
+                    <div class="p-8">
+                        <p class="text-gray-700 mb-6">Premium quality paints with the widest range of colors and finishes for your home.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-xl overflow-hidden w-full max-w-md">
+                    <div class="h-48 bg-astral flex items-center justify-center">
+                        <div class="text-4xl font-bold text-white">Asian Paints</div>
+                    </div>
+                    <div class="p-8">
+                        <p class="text-gray-700 mb-6">Innovative paint solutions with superior durability and weather resistance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+     <div id="services"></div>
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 text-gray-800">Our Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+                    <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="home"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Home Painting</h3>
+                    <p class="text-gray-600">Professional interior and exterior painting services for residential properties.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+                    <div class="w-16 h-16 bg-secondary text-white rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="briefcase"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Commercial Painting</h3>
+                    <p class="text-gray-600">Durable and aesthetic painting solutions for offices and commercial spaces.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+                    <div class="w-16 h-16 bg-astral text-white rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="edit"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Color Consultation</h3>
+                    <p class="text-gray-600">Expert advice to help you choose the perfect colors for your space.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+     <!-- <div id="gallery"></div>
+    <section class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 text-gray-800">Our Work Gallery</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <div class="overflow-hidden rounded-xl shadow-lg">
+                    <img src="http://static.photos/home/640x360/1" alt="Paint work" loading="lazy" class="w-full h-64 object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl shadow-lg">
+                    <img src="http://static.photos/home/640x360/2" alt="Paint work" loading="lazy" class="w-full h-64 object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl shadow-lg">
+                    <img src="http://static.photos/home/640x360/3" alt="Paint work" loading="lazy" class="w-full h-64 object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl shadow-lg">
+                    <img src="http://static.photos/home/640x360/4" alt="Paint work" loading="lazy" class="w-full h-64 object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl shadow-lg">
+                    <img src="http://static.photos/home/640x360/5" alt="Paint work" loading="lazy" class="w-full h-64 object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl shadow-lg">
+                    <img src="http://static.photos/home/640x360/6" alt="Paint work" loading="lazy" class="w-full h-64 object-cover hover:scale-105 transition duration-500">
+                </div>
+</div> -->
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-primary to-secondary">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Ready to Transform Your Space?</h2>
+            <p class="text-xl text-white mb-8 max-w-2xl mx-auto">Contact us today for a free consultation and estimate.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="tel:+919352797395" class="px-8 py-4 bg-white text-primary font-bold rounded-full hover:bg-gray-100 transition duration-300 flex items-center justify-center gap-2">
+                    <i data-feather="phone"></i> Call Now
+                </a>
+                <a href="https://wa.me/919352797395" class="px-8 py-4 bg-green-500 text-white font-bold rounded-full hover:bg-green-600 transition duration-300 flex items-center justify-center gap-2">
+                    <i data-feather="message-square"></i> WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </section>
+    <custom-footer></custom-footer>
+    <script src="components/navbar.js" defer></script>
+    <script src="components/footer.js" defer></script>
+    <script src="script.js" defer></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            feather.replace();
+        });
+    </script>
+</body>
+</html>
