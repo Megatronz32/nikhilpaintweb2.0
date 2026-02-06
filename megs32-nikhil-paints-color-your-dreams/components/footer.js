@@ -126,14 +126,14 @@ display: block;
           <a href="/" class="footer-logo">Nikhil Paints</a>
           <p>We provide premium quality paints and professional painting services to transform your spaces into beautiful, vibrant environments.</p>
           <div class="social-icons">
-            <a href="https://instagram.com" target="_blank" class="social-icon">
+            <a href="https://www.instagram.com/nikhilpaints_alwar?igsh=cXlrOHg1dHV6OHVo" target="_blank" class="social-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
                 <circle cx="12" cy="12" r="3"/>
                 <rect x="2" y="2" width="20" height="20" rx="5"/>
                 <circle cx="17.5" cy="6.5" r="1"/>
               </svg>
             </a>
-            <a href="https://wa.me/1234567890" target="_blank" class="social-icon">
+            <a href="https://wa.me/919352797395" target="_blank" class="social-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M21 11.5a8.38 8.38 0 0 1-1.8 5.3L21 21l-4.3-1.8a8.38 8.38 0 0 1-5.2 1.7A8.5 8.5 0 1 1 21 11.5z"/>
                 <path d="M8.5 9.5c.5 2 3 4.5 5 5"/>
@@ -155,8 +155,8 @@ display: block;
           <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#services">Services</a></li>
-            <li><a href="#gallery">Gallery</a></li>
-            <li><a href="https://wa.me/1234567890">Contact</a></li>
+            
+            <li><a href="https://wa.me/919352797395">Contact</a></li>
           </ul>
         </div>
         

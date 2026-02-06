@@ -135,7 +135,7 @@ class CustomNavbar extends HTMLElement {
         }
       </style>
       <nav id="navbar" aria-label="Main navigation">
-<div class="nav-container">
+        <div class="nav-container">
           <a href="/" class="logo">Nikhil Paints</a>
           <div class="nav-links">
             <a href="#home">Home</a>

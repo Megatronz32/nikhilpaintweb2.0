@@ -9,11 +9,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nikhil Paints - Color Your Dreams</title>
+    <title>Best Paint in Alwar | Premium Quality & Services In Alwar | Nikhil Paints</title>
+    <link rel="icon" type="image/x-icon" href="/components/faviconsite.ico">
     <link rel="stylesheet" href="style.css">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
     <script src="https://unpkg.com/feather-icons"></script>
+    <meta name="description" content="Discover premium interior and exterior paints at unbeatable prices in Alwar. Trusted by homeowners and professionals alike. Visit our store for quality finishes and expert advice.">
     <script>
       tailwind.config = {
         theme: {
@@ -28,6 +30,15 @@
         }
       }
     </script>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J75H4DC4Q2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-J75H4DC4Q2');
+</script>
 </head>
 <body class="bg-gray-50">
     <custom-navbar></custom-navbar>
@@ -143,12 +154,18 @@
             <h2 class="text-4xl font-bold text-white mb-6">Ready to Transform Your Space?</h2>
             <p class="text-xl text-white mb-8 max-w-2xl mx-auto">Contact us today for a free consultation and estimate.</p>
             <div class="flex flex-col sm:flex-row justify-center gap-4">
-                <a href="tel:+919352797395" class="px-8 py-4 bg-white text-primary font-bold rounded-full hover:bg-gray-100 transition duration-300 flex items-center justify-center gap-2">
-                    <i data-feather="phone"></i> Call Now
+                <a
+                    href="tel:+919352797395"class="md:hidden px-8 py-4 bg-white text-primary font-bold rounded-full hover:bg-gray-100 transition duration-300 flex items-center justify-center gap-2"
+                >
+                <i data-feather="phone"></i> Call Now
                 </a>
-                <a href="https://wa.me/919352797395" class="px-8 py-4 bg-green-500 text-white font-bold rounded-full hover:bg-green-600 transition duration-300 flex items-center justify-center gap-2">
-                    <i data-feather="message-square"></i> WhatsApp Us
+
+                <a
+                    href="https://wa.me/919352797395" target="_blank" class="px-8 py-4 bg-green-500 text-white font-bold rounded-full hover:bg-green-600 transition duration-300 flex items-center justify-center gap-2"
+                >
+                <i data-feather="message-square"></i> WhatsApp Us
                 </a>
+
             </div>
         </div>
     </section>
